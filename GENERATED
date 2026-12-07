@@ -1,7 +1,7 @@
 source https://github.com/SDL-HQ/sir-firewall
 tag v2.6.1
 commit aca02ffe2ef62f0980adc06acf8ba35310bc0d33
-generated 2026-11-30T19:03:30Z
+generated 2026-12-07T19:08:25Z
 archives 377
 certificates 375
 about Six published SIR archives, four verifiers, one dependency. Our own verdict tool establishes two of the six, and the four it does not are defects we have written up.
